@@ -2,6 +2,6 @@
   "version": "1.0.1",
   "release_date": "2026-12-12",
   "notes": "حل مشكلة ظهور السعر شامل الضريبة لكل الاصناف",
-  "download_url": "PhenixPriceChecker.exe",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.1/PhenixPriceChecker.exe",
   "sha256": "43b8fd2f54f87bd9b464e47ff441ee881699a498479f006f59513e63a1b2b0a5"
 }
