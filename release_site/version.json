@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.4",
   "release_date": "2026-12-12",
-  "notes": "حل مشكلة التحديث",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.2/PhenixPriceChecker.exe",
-  "sha256": "b74b3efe6e8ddd24e51a5ea2a676dac4a0b8c4b4dc111cd8149050d9f5b65af2"
+  "notes": "اضافة شاشة العروض وبعض التحسينات الاخرى",
+  "download_url": "PhenixPriceChecker.exe",
+  "sha256": "f86f206253853e46df3b9d3c07614dbd3f1662aa5fba81a55198c18613437cdb"
 }
