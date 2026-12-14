@@ -1,7 +1,7 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "release_date": "2026-12-14",
-  "notes": "fix stuck after update sk",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.26/PhenixPriceChecker.exe",
-  "sha256": "c5e6d9cd7d4ad08bdcd28afde615d85b68161734a0940074bd883d26f2876dd5"
+  "notes": "",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.27/PhenixPriceChecker.exe",
+  "sha256": "d6a5c68bcf0eca87ce55d606a012dc248ee3c89befe81077481ce034605e2b3f"
 }
