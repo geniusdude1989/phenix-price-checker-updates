@@ -1,7 +1,7 @@
 {
-  "version": "1.0.13",
-  "release_date": "2026-12-12",
-  "notes": "",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.13/PhenixPriceChecker.exe",
-  "sha256": "898bd6f3292244bbb5ab3f3755477da6f8ec3d06a4df65e9afe6a48412486fce"
+  "version": "1.0.16",
+  "release_date": "2026-12-14",
+  "notes": "نظام الحماية",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.16/PhenixPriceChecker.exe",
+  "sha256": "c3f6af1150047d5ed6a39578dbfff3d9d5b70400e32c1ae47d7efe3c616332c5"
 }
