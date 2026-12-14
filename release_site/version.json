@@ -1,7 +1,7 @@
 {
-  "version": "1.0.32",
+  "version": "1.0.33",
   "release_date": "2026-12-14",
-  "notes": "نظام الحماية",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.32/PhenixPriceChecker.exe",
-  "sha256": "9a0dcc0e70f784d10c0bbf75407021388f20631daf5c3f5eb9319b5e3074ce61"
+  "notes": "add cloud flair tunnel",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.33/PhenixPriceChecker.exe",
+  "sha256": "71ba0c727a4a0f4f2dc08dedaf0651fad79b3319d2dc00639f30fc75062c44a2"
 }
