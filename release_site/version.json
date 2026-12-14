@@ -1,7 +1,7 @@
 {
-  "version": "1.0.20",
+  "version": "1.0.21",
   "release_date": "2026-12-14",
-  "notes": "لوحة تحكم الفروع",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.20/PhenixPriceChecker.exe",
-  "sha256": "063141bde98ba2dbac8e825e2e31adcd2e38c597de67901d2ce0dea2330d0277"
+  "notes": "fix stuck after update branch",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.21/PhenixPriceChecker.exe",
+  "sha256": "ee5dbaafa3e366e18f7607ebe2353bea03fd9417df7ae2c1f9035ebc5bb6e93b"
 }
