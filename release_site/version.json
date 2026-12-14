@@ -1,7 +1,7 @@
 {
-  "version": "1.0.35",
+  "version": "1.0.43",
   "release_date": "2026-12-14",
-  "notes": "cloud flair heart beat",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.35/PhenixPriceChecker.exe",
-  "sha256": "b27f2491d1de6a2246399aec5de039fd398de5ed19325b7f48f987e78caddc97"
+  "notes": "add delivery option",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.43/PhenixPriceChecker.exe",
+  "sha256": "72872908a0764ddb41cf22c7dec1163d280be938c2245a2abcb47262c9d12731"
 }
