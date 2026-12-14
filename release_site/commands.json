@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-14T11:45:49.730257",
+  "updated_at": "2026-12-14T11:45:54.890068",
   "commands": [
+    {
+      "cmd_id": "cmd_1797241554_2ec3d5",
+      "target_branch": "all",
+      "action": "push_settings",
+      "payload": {
+        "auto_sync_interval": 120,
+        "auto_update": false,
+        "auto_kiosk": false,
+        "show_offers_tab": true,
+        "show_license_tab": false,
+        "show_pos_tab": false,
+        "show_shifts_tab": false,
+        "show_admin_tab": true,
+        "show_backup_tab": true,
+        "telemetry_url": "https://phenix-heartbeat.hefnyelgenius.workers.dev/"
+      },
+      "created_at": "2026-12-14T11:45:54.890053"
+    },
     {
       "cmd_id": "cmd_1797241549_627e05",
       "target_branch": "all",
@@ -223,13 +241,6 @@
       "action": "update_now",
       "payload": {},
       "created_at": "2026-12-14T09:14:19.600549"
-    },
-    {
-      "cmd_id": "cmd_1797232039_e2047a",
-      "target_branch": "branch-1",
-      "action": "update_now",
-      "payload": {},
-      "created_at": "2026-12-14T09:07:19.786197"
     }
   ]
 }
