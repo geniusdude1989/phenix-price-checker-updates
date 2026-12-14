@@ -1,7 +1,7 @@
 {
-  "version": "1.0.25",
+  "version": "1.0.26",
   "release_date": "2026-12-14",
-  "notes": "qr code",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.25/PhenixPriceChecker.exe",
-  "sha256": "9b058c58899ee6d9b3417fa9f1b3822f1e890e8502abf6890631faf5218bcae4"
+  "notes": "fix stuck after update sk",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.26/PhenixPriceChecker.exe",
+  "sha256": "c5e6d9cd7d4ad08bdcd28afde615d85b68161734a0940074bd883d26f2876dd5"
 }
