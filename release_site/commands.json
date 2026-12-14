@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-14T11:09:21.308221",
+  "updated_at": "2026-12-14T11:12:05.923250",
   "commands": [
+    {
+      "cmd_id": "cmd_1797239525_1bb008",
+      "target_branch": "all",
+      "action": "set_kiosk",
+      "payload": {
+        "auto_kiosk": false
+      },
+      "created_at": "2026-12-14T11:12:05.923234"
+    },
     {
       "cmd_id": "cmd_1797239361_864334",
       "target_branch": "all",
