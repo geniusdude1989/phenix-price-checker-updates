@@ -1,7 +1,7 @@
 {
-  "version": "1.0.49",
+  "version": "1.0.50",
   "release_date": "2026-12-15",
-  "notes": "gouna layout change to orange",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.49-beta/PhenixPriceChecker.exe",
-  "sha256": "b4373a2f34a45519c71fcf0f3e589c898b72892ea97680e47ead1a95a3bfd78d"
+  "notes": "v1.0.50: إعلان صوتي للعروض + شريط برتقالي + نشرة الكريسماس + إصلاح التحديث",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.50-beta/PhenixPriceChecker.exe",
+  "sha256": "fa948d730eb9b2e668a35a11c45c33af52b1e58f34c9d62c21f1e492e2d05350"
 }
