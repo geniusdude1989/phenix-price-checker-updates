@@ -1,7 +1,7 @@
 {
-  "version": "1.0.53",
+  "version": "1.0.54",
   "release_date": "2026-12-15",
-  "notes": "v1.0.53: قائمة موسيقى الكريسماس الهادئة (5 ألحان كلاسيكية بنغمة دافئة)",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.53-beta/PhenixPriceChecker.exe",
-  "sha256": "ba8f823256a5deb2f0543ba320057438f89881623f9d4b48fddcd509b22707c8"
+  "notes": "v1.0.54: أداة فحص جداول المبيعات والورديات في فينيكس (debug-reports)",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.54-beta/PhenixPriceChecker.exe",
+  "sha256": "6c9043df7f2e9492a25db320058d80954d0a222f76aa6978a5d3e22c76c15c2c"
 }
