@@ -21,17 +21,6 @@
       "created_at": "2026-12-12T17:33:28.867436",
       "updated_at": "2026-12-12T17:33:28.867447"
     },
-    "OBD-41DC-C7B9-E744": {
-      "serial": "OBD-41DC-C7B9-E744",
-      "branch_name": "عبيد الجونة",
-      "active": true,
-      "remote_kill": false,
-      "plan_name": "Annual Branch License",
-      "plan_end": "2027-12-12",
-      "message": "",
-      "created_at": "2026-12-12T17:35:41.704717",
-      "updated_at": "2026-12-12T17:35:41.704733"
-    },
     "OBD-7731-748D-DD89": {
       "serial": "OBD-7731-748D-DD89",
       "branch_name": "دفايس",
