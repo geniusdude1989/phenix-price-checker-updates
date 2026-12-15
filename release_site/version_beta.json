@@ -1,7 +1,7 @@
 {
-  "version": "1.0.50",
+  "version": "1.0.51",
   "release_date": "2026-12-15",
-  "notes": "v1.0.50: إعلان صوتي للعروض + شريط برتقالي + نشرة الكريسماس + إصلاح التحديث",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.50-beta/PhenixPriceChecker.exe",
-  "sha256": "fa948d730eb9b2e668a35a11c45c33af52b1e58f34c9d62c21f1e492e2d05350"
+  "notes": "v1.0.51: موسيقى Jingle Bells للكريسماس + تنبيه Telegram عند توقف المزامنة + التشغيل التلقائي",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.51-beta/PhenixPriceChecker.exe",
+  "sha256": "e52d612f886f21c73f6385991adeca1bf26369fe854b084c7ea24271c35b86dd"
 }
