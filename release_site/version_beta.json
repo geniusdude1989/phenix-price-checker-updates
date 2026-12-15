@@ -1,7 +1,7 @@
 {
-  "version": "1.0.51",
+  "version": "1.0.52",
   "release_date": "2026-12-15",
-  "notes": "v1.0.51: موسيقى Jingle Bells للكريسماس + تنبيه Telegram عند توقف المزامنة + التشغيل التلقائي",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.51-beta/PhenixPriceChecker.exe",
-  "sha256": "e52d612f886f21c73f6385991adeca1bf26369fe854b084c7ea24271c35b86dd"
+  "notes": "v1.0.52: ملاءمة شاشة الكيوسك وإظهار العروض كاملة + حذف التعليق الصوتي والإبقاء على موسيقى الكريسماس",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.52-beta/PhenixPriceChecker.exe",
+  "sha256": "ddfcc1b817e68642dec298d44a8b174f479ad1733c5eed995cb46b3df3c899d2"
 }
