@@ -1,7 +1,7 @@
 {
-  "version": "1.0.61",
+  "version": "1.0.62",
   "release_date": "2026-12-17",
-  "notes": "v1.0.61: اكتشاف تلقائي لأعمدة الفواتير والحسابات في فينيكس لحل مشكلة الأصفار في تقارير الجونة",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.61-beta/PhenixPriceChecker.exe",
-  "sha256": "19eabdfe779d4cce6711a7c4cc9a74f8b33e301b56fe0be6267905bafe28ace0"
+  "notes": "v1.0.62: تصحيح حساب الربح من التكلفة الفعلية + طرح المرتجعات + فلترة الفواتير حسب الفرع",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.62-beta/PhenixPriceChecker.exe",
+  "sha256": "93fa0f0c804c8db2bdf41ad545d496fcb6d4c1853783c6a4f839dcac1b75cf5b"
 }
