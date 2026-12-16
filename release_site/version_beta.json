@@ -1,7 +1,7 @@
 {
-  "version": "1.0.56",
+  "version": "1.0.57",
   "release_date": "2026-12-16",
-  "notes": "v1.0.56: تقرير تفصيلي للأصناف الممسوحة والأكثر مسحاً مع بحث وتصدير Excel",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.56-beta/PhenixPriceChecker.exe",
-  "sha256": "255c8bd2cde4c4a39f7c0396d3be2b833c683b9067988fd514cffc28d1858412"
+  "notes": "v1.0.57: تقليل نبض الأجهزة لـ 30 دقيقة + حفظ كاش الأجهزة محلياً + حماية Cloudflare Worker",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.57-beta/PhenixPriceChecker.exe",
+  "sha256": "90ea019a355eee658d7d40d8ffd1cbd434a06bd057418630916b1ac107a54bad"
 }
