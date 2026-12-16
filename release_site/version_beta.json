@@ -1,7 +1,7 @@
 {
-  "version": "1.0.63",
+  "version": "1.0.64",
   "release_date": "2026-12-17",
-  "notes": "v1.0.63: إضافة اختيار تاريخ محدد (من - إلى) للتقارير والتصدير",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.63-beta/PhenixPriceChecker.exe",
-  "sha256": "a8babf3b6b3a3aafd6bb4dbef7e17940dbd7c3e07c63607d897762d1390aedb7"
+  "notes": "v1.0.64: تفعيل فلترة الفرع bill_brid وإصلاح عمود الكمية Amount والتكلفة costprice في تقارير فينيكس",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.64-beta/PhenixPriceChecker.exe",
+  "sha256": "df5718caa6d6e849cdaeec9a30df50657f759a5e5477099c60312f5594bbd737"
 }
