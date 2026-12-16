@@ -1,7 +1,7 @@
 {
-  "version": "1.0.57",
+  "version": "1.0.58",
   "release_date": "2026-12-16",
-  "notes": "v1.0.57: تقليل نبض الأجهزة لـ 30 دقيقة + حفظ كاش الأجهزة محلياً + حماية Cloudflare Worker",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.57-beta/PhenixPriceChecker.exe",
-  "sha256": "90ea019a355eee658d7d40d8ffd1cbd434a06bd057418630916b1ac107a54bad"
+  "notes": "v1.0.58: لوحة صحة الفروع + أوامر سحابية فورية + مقارنة أكثر الأصناف مسحاً بين الفروع",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.58-beta/PhenixPriceChecker.exe",
+  "sha256": "59d6ee68051d60355769140966956d0c51d17664e6194fdf1f943cfefcb34d3d"
 }
