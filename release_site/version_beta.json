@@ -1,7 +1,7 @@
 {
-  "version": "1.0.55",
-  "release_date": "2026-12-15",
-  "notes": "v1.0.55: استعلام فوري فائق السرعة + تكبير خانة الباركود + تصغير وخيار إخفاء شريط العروض",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.55-beta/PhenixPriceChecker.exe",
-  "sha256": "5b806a279352d96759bdfadee2a5ad9e078b86cd09da6415500187be58c9fb8d"
+  "version": "1.0.56",
+  "release_date": "2026-12-16",
+  "notes": "v1.0.56: تقرير تفصيلي للأصناف الممسوحة والأكثر مسحاً مع بحث وتصدير Excel",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.56-beta/PhenixPriceChecker.exe",
+  "sha256": "255c8bd2cde4c4a39f7c0396d3be2b833c683b9067988fd514cffc28d1858412"
 }
