@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-17T01:07:52.458577",
+  "updated_at": "2026-12-17T01:18:34.753768",
   "commands": [
+    {
+      "cmd_id": "cmd_1797463114_ce3a0a",
+      "target_branch": "عبيد الجونة",
+      "action": "update_now",
+      "payload": {},
+      "created_at": "2026-12-17T01:18:34.753752"
+    },
     {
       "cmd_id": "cmd_1797462472_a2eab5",
       "target_branch": "عبيد الجونة",
@@ -220,13 +227,6 @@
       "action": "update_now",
       "payload": {},
       "created_at": "2026-12-14T10:19:16.333956"
-    },
-    {
-      "cmd_id": "cmd_1797236275_372a67",
-      "target_branch": "all",
-      "action": "update_now",
-      "payload": {},
-      "created_at": "2026-12-14T10:17:55.053709"
     }
   ]
 }
