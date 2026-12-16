@@ -1,7 +1,7 @@
 {
-  "version": "1.0.59",
-  "release_date": "2026-12-16",
-  "notes": "v1.0.59: ربط أرصدة الخزينة والبنوك والشيكات والمخازن في التقارير + تقرير المالك اليومي عبر واتساب",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.59-beta/PhenixPriceChecker.exe",
-  "sha256": "63ad2472a366734b89db623fab046193e3607aaacbf49dc7cfa1aad61d66a33c"
+  "version": "1.0.60",
+  "release_date": "2026-12-17",
+  "notes": "v1.0.60: جروب مستقل للباركودات غير المسجلة أو بدون سعر مع تصدير Excel",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.60-beta/PhenixPriceChecker.exe",
+  "sha256": "ce5a20af0cce45adb4225172517b4d9b6e533d7a004cdd278f3793249f3a2bd6"
 }
