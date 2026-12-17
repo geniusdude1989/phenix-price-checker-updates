@@ -1,7 +1,7 @@
 {
-  "version": "1.0.65",
+  "version": "1.0.66",
   "release_date": "2026-12-17",
-  "notes": "v1.0.65: منع تكرار الحسابات الأب + فصل البنوك عن الخزينة + اكتشاف جداول المخازن تلقائياً",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.65-beta/PhenixPriceChecker.exe",
-  "sha256": "ae9a9222bd7087e85b2b577091cc4cb351df895a126f472c356ee917a52f821a"
+  "notes": "v1.0.66: دعم الأصناف متعددة الباركودات في المزامنة والاستعلام المباشر",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.66-beta/PhenixPriceChecker.exe",
+  "sha256": "274d7aa88b909e266fe6169516a5029d17482a24b856e34b8383986fec6d79a1"
 }
