@@ -1,7 +1,7 @@
 {
-  "version": "1.0.70",
+  "version": "1.0.71",
   "release_date": "2026-12-17",
-  "notes": "v1.0.70: إرسال ملخص المبيعات والأرصدة والباركودات غير المسجلة للوحة الموبايل 24/7 على ebaidmarket.com",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.70-beta/PhenixPriceChecker.exe",
-  "sha256": "16ff9200e18b5ea8108409e0ac48dfa912a29b55100ca5bddd5dcac583e6e1e7"
+  "notes": "v1.0.71: تجهيز حزمة السيرفر الدائمة VPS_Package ودعم تثبيت التطبيق على الموبايل (PWA)",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.71-beta/PhenixPriceChecker.exe",
+  "sha256": "a9577846f6c582e015cbf8c35df2fdfbb7e0de617f08144d240c7eeb7cb7f936"
 }
