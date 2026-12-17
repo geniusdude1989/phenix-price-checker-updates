@@ -1,7 +1,7 @@
 {
-  "version": "1.0.43",
-  "release_date": "2026-12-14",
-  "notes": "add delivery option",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.43/PhenixPriceChecker.exe",
-  "sha256": "72872908a0764ddb41cf22c7dec1163d280be938c2245a2abcb47262c9d12731"
+  "version": "1.0.66",
+  "release_date": "2026-12-17",
+  "notes": "v1.0.66: إصدار مستقر — استعلام فوري سريع، دعم الباركودات المتعددة، تقارير الأصناف الممسوحة وغير المسجلة، ربط أرصدة فينيكس وتقرير المالك عبر واتساب",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.66/PhenixPriceChecker.exe",
+  "sha256": "9ab9f33f40bf026c4b9a2315f90cd3afc6d8b70a12e76f469418a06cbad5f17d"
 }
