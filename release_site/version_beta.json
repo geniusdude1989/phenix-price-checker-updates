@@ -1,7 +1,7 @@
 {
-  "version": "1.0.67",
+  "version": "1.0.68",
   "release_date": "2026-12-17",
-  "notes": "v1.0.67: إضافة زر مسح سجل الباركودات غير المسجلة بعد المراجعة",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.67-beta/PhenixPriceChecker.exe",
-  "sha256": "4edbb31dfe3b018305967426620a92c94233719cfbe188772acbf344e8c8d497"
+  "notes": "v1.0.68: ربط النبض والأوامر الفورية على سيرفر ebaidmarket.com بدون أي حدود يومية",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.68-beta/PhenixPriceChecker.exe",
+  "sha256": "ac051374a398c328fb00f6f44585bb03cd49f7b98fb91c493759bd3e8fd6c364"
 }
