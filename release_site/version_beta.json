@@ -1,7 +1,7 @@
 {
-  "version": "1.0.68",
+  "version": "1.0.69",
   "release_date": "2026-12-17",
-  "notes": "v1.0.68: ربط النبض والأوامر الفورية على سيرفر ebaidmarket.com بدون أي حدود يومية",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.68-beta/PhenixPriceChecker.exe",
-  "sha256": "ac051374a398c328fb00f6f44585bb03cd49f7b98fb91c493759bd3e8fd6c364"
+  "notes": "v1.0.69: تأمين رابط النبض والأوامر على ebaidmarket.com بمفتاح سري X-Phenix-Key",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.69-beta/PhenixPriceChecker.exe",
+  "sha256": "c1213e92ab25315ea061c07e0acce0ffa3d759c0a9918b7d342dca15fc8388b1"
 }
