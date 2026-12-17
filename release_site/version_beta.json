@@ -1,7 +1,7 @@
 {
-  "version": "1.0.66",
+  "version": "1.0.67",
   "release_date": "2026-12-17",
-  "notes": "v1.0.66: دعم الأصناف متعددة الباركودات في المزامنة والاستعلام المباشر",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.66-beta/PhenixPriceChecker.exe",
-  "sha256": "274d7aa88b909e266fe6169516a5029d17482a24b856e34b8383986fec6d79a1"
+  "notes": "v1.0.67: إضافة زر مسح سجل الباركودات غير المسجلة بعد المراجعة",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.67-beta/PhenixPriceChecker.exe",
+  "sha256": "4edbb31dfe3b018305967426620a92c94233719cfbe188772acbf344e8c8d497"
 }
