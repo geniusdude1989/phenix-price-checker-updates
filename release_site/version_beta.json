@@ -1,7 +1,7 @@
 {
-  "version": "1.0.75",
+  "version": "1.0.76",
   "release_date": "2026-12-18",
-  "notes": "Accountant PIN review & approval workflow for receiving invoices",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.75-beta/PhenixPriceChecker.exe",
-  "sha256": "75feaa7ac4ec3d4731d4e220d4b3a1c66882659eabdff41d938bdffd9f7b4e1d"
+  "notes": "Universal mobile camera barcode scanning with ZXing + autofocus",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.76-beta/PhenixPriceChecker.exe",
+  "sha256": "2d91fae065a82e058f47a674460cce2709b25f565dab4319e8845596582dc4b6"
 }
