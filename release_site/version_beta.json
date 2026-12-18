@@ -1,7 +1,7 @@
 {
-  "version": "1.0.80",
+  "version": "1.0.81",
   "release_date": "2026-12-19",
-  "notes": "Clone active Phenix material/unit template when auto-creating new items",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.80-beta/PhenixPriceChecker.exe",
-  "sha256": "4c82faeec1a96544d913f5fbcc3a3040971341a16c9e67f1acd405ca89f2499c"
+  "notes": "Add /api/phenix/debug-last-receipt diagnostic",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.81-beta/PhenixPriceChecker.exe",
+  "sha256": "8f8707edf3d1ea670aa98783db8d5404aaa9b42fa52f473a4ecbc7cc5294ea43"
 }
