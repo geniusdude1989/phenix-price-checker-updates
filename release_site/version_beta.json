@@ -1,7 +1,7 @@
 {
-  "version": "1.0.78",
+  "version": "1.0.79",
   "release_date": "2026-12-18",
-  "notes": "Fix Phenix material/barcode resolution during purchase invoice posting",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.78-beta/PhenixPriceChecker.exe",
-  "sha256": "d62da01b6e4c5f440a720f363e3b11dcbf44edaba529851e2c5bbfe0d905e564"
+  "notes": "Fix bill_tid sequential serial (4719->4720) and auto-create unregistered items in Phenix",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.79-beta/PhenixPriceChecker.exe",
+  "sha256": "9f451d613226211126bf4f5fdeec1d803eeb6100e1b417d717bd69b367439cb0"
 }
