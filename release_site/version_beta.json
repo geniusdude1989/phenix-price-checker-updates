@@ -1,7 +1,7 @@
 {
-  "version": "1.0.81",
+  "version": "1.0.82",
   "release_date": "2026-12-19",
-  "notes": "Add /api/phenix/debug-last-receipt diagnostic",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.81-beta/PhenixPriceChecker.exe",
-  "sha256": "8f8707edf3d1ea670aa98783db8d5404aaa9b42fa52f473a4ecbc7cc5294ea43"
+  "notes": "Fix new Phenix item creation (Class_ID, Tax Source, sequential Material_code, valid template)",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.82-beta/PhenixPriceChecker.exe",
+  "sha256": "46b2e70e3c1597e5eac91d1b058060a7ae00db77a781be56c5699682a10d4a5a"
 }
