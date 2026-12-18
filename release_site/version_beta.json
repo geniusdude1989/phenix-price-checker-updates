@@ -1,7 +1,7 @@
 {
-  "version": "1.0.73",
+  "version": "1.0.74",
   "release_date": "2026-12-18",
-  "notes": "Mobile receiving with Phenix suppliers and purchase invoice posting",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.73-beta/PhenixPriceChecker.exe",
-  "sha256": "51ee9fdf49cf95486671208f985027376ddb97c47b08ee7b8f0427402f1a7e46"
+  "notes": "Add Mobile Login tab with Cloudflare Quick Tunnel renew & QR codes",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.74-beta/PhenixPriceChecker.exe",
+  "sha256": "551e3a43f503cbf690465cc3811a8e53b5ccf6b4a509fb77597ad03309069f76"
 }
