@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-19T00:13:16.947712",
+  "updated_at": "2026-12-19T00:23:51.565118",
   "commands": [
+    {
+      "cmd_id": "cmd_1797632631_be198d",
+      "target_branch": "عبيد الجونة",
+      "action": "update_now",
+      "payload": {},
+      "created_at": "2026-12-19T00:23:51.565105"
+    },
     {
       "cmd_id": "cmd_1797631996_1cf5ea",
       "target_branch": "vps-online",
@@ -205,13 +212,6 @@
       "action": "update_now",
       "payload": {},
       "created_at": "2026-12-17T01:18:34.753752"
-    },
-    {
-      "cmd_id": "cmd_1797462472_a2eab5",
-      "target_branch": "عبيد الجونة",
-      "action": "update_now",
-      "payload": {},
-      "created_at": "2026-12-17T01:07:52.458561"
     }
   ]
 }
