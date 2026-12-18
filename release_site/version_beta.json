@@ -1,7 +1,7 @@
 {
-  "version": "1.0.76",
+  "version": "1.0.77",
   "release_date": "2026-12-18",
-  "notes": "Universal mobile camera barcode scanning with ZXing + autofocus",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.76-beta/PhenixPriceChecker.exe",
-  "sha256": "2d91fae065a82e058f47a674460cce2709b25f565dab4319e8845596582dc4b6"
+  "notes": "High-speed barcode scanner (50ms native + format-filtered ZXing) and instant beep/vibrate",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.77-beta/PhenixPriceChecker.exe",
+  "sha256": "98e7ac57c5cfd6f7ff307c1a1906c531020ff67808ad1d924f1933acd3de1dd6"
 }
