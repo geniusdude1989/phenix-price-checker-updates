@@ -1,7 +1,7 @@
 {
-  "version": "1.0.82",
+  "version": "1.0.83",
   "release_date": "2026-12-19",
-  "notes": "Fix new Phenix item creation (Class_ID, Tax Source, sequential Material_code, valid template)",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.82-beta/PhenixPriceChecker.exe",
-  "sha256": "46b2e70e3c1597e5eac91d1b058060a7ae00db77a781be56c5699682a10d4a5a"
+  "notes": "Discover Phenix classes table & per-new-item class/source selection in accountant view",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.83-beta/PhenixPriceChecker.exe",
+  "sha256": "57d3e5eb441e76c4d3c9308f584b3f757e92fbc10e2e8a3c93a2e44c65368e90"
 }
