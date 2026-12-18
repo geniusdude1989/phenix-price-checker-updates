@@ -1,7 +1,7 @@
 {
-  "version": "1.0.77",
+  "version": "1.0.78",
   "release_date": "2026-12-18",
-  "notes": "High-speed barcode scanner (50ms native + format-filtered ZXing) and instant beep/vibrate",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.77-beta/PhenixPriceChecker.exe",
-  "sha256": "98e7ac57c5cfd6f7ff307c1a1906c531020ff67808ad1d924f1933acd3de1dd6"
+  "notes": "Fix Phenix material/barcode resolution during purchase invoice posting",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.78-beta/PhenixPriceChecker.exe",
+  "sha256": "d62da01b6e4c5f440a720f363e3b11dcbf44edaba529851e2c5bbfe0d905e564"
 }
