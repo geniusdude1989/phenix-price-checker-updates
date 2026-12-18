@@ -1,7 +1,7 @@
 {
-  "version": "1.0.72",
+  "version": "1.0.73",
   "release_date": "2026-12-18",
-  "notes": "Add /api/phenix/debug-purchases diagnostic endpoint",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.72-beta/PhenixPriceChecker.exe",
-  "sha256": "b71939c819912bb467ba927f08a18ece43c89558aa99c1ade9b86536b3aa213c"
+  "notes": "Mobile receiving with Phenix suppliers and purchase invoice posting",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.73-beta/PhenixPriceChecker.exe",
+  "sha256": "51ee9fdf49cf95486671208f985027376ddb97c47b08ee7b8f0427402f1a7e46"
 }
