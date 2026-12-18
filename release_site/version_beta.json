@@ -1,7 +1,7 @@
 {
-  "version": "1.0.71",
-  "release_date": "2026-12-17",
-  "notes": "v1.0.71: تجهيز حزمة السيرفر الدائمة VPS_Package ودعم تثبيت التطبيق على الموبايل (PWA)",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.71-beta/PhenixPriceChecker.exe",
-  "sha256": "a9577846f6c582e015cbf8c35df2fdfbb7e0de617f08144d240c7eeb7cb7f936"
+  "version": "1.0.72",
+  "release_date": "2026-12-18",
+  "notes": "Add /api/phenix/debug-purchases diagnostic endpoint",
+  "download_url": "PhenixPriceChecker.exe",
+  "sha256": "b71939c819912bb467ba927f08a18ece43c89558aa99c1ade9b86536b3aa213c"
 }
