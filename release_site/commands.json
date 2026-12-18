@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-18T22:45:20.916888",
+  "updated_at": "2026-12-18T22:58:20.176884",
   "commands": [
+    {
+      "cmd_id": "cmd_1797627500_5a1354",
+      "target_branch": "عبيد الجونة",
+      "action": "update_now",
+      "payload": {},
+      "created_at": "2026-12-18T22:58:20.176870"
+    },
     {
       "cmd_id": "cmd_1797626720_05fe8f",
       "target_branch": "vps-online",
@@ -216,13 +223,6 @@
         "telemetry_url": "https://phenix-heartbeat.hefnyelgenius.workers.dev/"
       },
       "created_at": "2026-12-14T11:45:54.890053"
-    },
-    {
-      "cmd_id": "cmd_1797241549_627e05",
-      "target_branch": "all",
-      "action": "update_now",
-      "payload": {},
-      "created_at": "2026-12-14T11:45:49.730238"
     }
   ]
 }
