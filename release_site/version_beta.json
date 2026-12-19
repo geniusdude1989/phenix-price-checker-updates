@@ -1,7 +1,7 @@
 {
-  "version": "1.0.83",
+  "version": "1.0.84",
   "release_date": "2026-12-19",
-  "notes": "Discover Phenix classes table & per-new-item class/source selection in accountant view",
-  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.83-beta/PhenixPriceChecker.exe",
-  "sha256": "57d3e5eb441e76c4d3c9308f584b3f757e92fbc10e2e8a3c93a2e44c65368e90"
+  "notes": "Locked clean mobile receiving view + mobile link scope selector",
+  "download_url": "https://github.com/geniusdude1989/phenix-price-checker-updates/releases/download/v1.0.84-beta/PhenixPriceChecker.exe",
+  "sha256": "6c57392fc525bef0f85d280d662171600f36527cb3adcd980d9ecd8a161fef68"
 }
